@@ -6,7 +6,7 @@ pygame.init()
 # Screen settings
 WIDTH, HEIGHT = 1000, 700
 screen = pygame.display.set_mode((WIDTH, HEIGHT))
-pygame.display.set_caption("Mini Minecraft")
+pygame.display.set_caption("Minecraft")
 
 # Colors
 SKY = (135, 206, 235)
